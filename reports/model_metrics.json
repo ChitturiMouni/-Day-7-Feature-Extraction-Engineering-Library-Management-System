@@ -1,0 +1,24 @@
+{
+  "rows": 1200,
+  "features": [
+    "member_age",
+    "page_count",
+    "prior_loans",
+    "loan_days",
+    "due_month",
+    "due_weekday",
+    "checkout_month",
+    "checkout_weekday",
+    "is_weekend_checkout",
+    "pages_per_loan_day",
+    "prior_loans_per_year",
+    "page_count_x_prior_loans",
+    "weekend_x_prior_loans",
+    "member_age_band"
+  ],
+  "r_squared": 0.8112,
+  "mae_days": 1.4765,
+  "rmse_days": 2.0168,
+  "target": "late_days",
+  "note": "Synthetic demonstration only; metrics are not evidence of real borrower behavior."
+}

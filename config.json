@@ -1,0 +1,8 @@
+{
+  "database_path": "data/library.db",
+  "synthetic_data_path": "data/synthetic_loans.csv",
+  "model_report_path": "reports/model_metrics.json",
+  "random_seed": 42,
+  "synthetic_rows": 1200,
+  "test_size": 0.2
+}
